@@ -12,7 +12,7 @@ To perform basic Git operations.
 
 
 
-\## Student Details 
+\## Student Details
 
 Name: VYSHNAVI E R
 
@@ -43,6 +43,18 @@ Register Number:URK24CS1259
 \## Result
 
 Git operations were successfully performed.
+
+
+
+\## Feature Update
+
+
+
+This content was added using a separate Git branch. Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
+
+
 
 
 
